@@ -1,0 +1,13 @@
+{
+  "psnr": 32.203723016550484,
+  "ssim": 0.8987557373618189,
+  "sam_deg": 5.992997165747808,
+  "missing_rmse": 0.02563309414204252,
+  "elapsed_seconds": 350.7041787999999,
+  "initial_psnr": 29.696994272561703,
+  "initial_missing_rmse": 0.03581210065184577,
+  "steps": 3100,
+  "requested_steps": 3100,
+  "time_limit_reached": false,
+  "trainable_params": 1073096
+}

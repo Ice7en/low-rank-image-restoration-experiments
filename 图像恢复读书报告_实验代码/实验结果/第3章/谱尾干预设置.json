@@ -1,0 +1,47 @@
+{
+  "checkpoint": "E1_latest.pt",
+  "target_object": "DELTA express / coefficients, per transformed-band matrix",
+  "directions_per_slice": 16,
+  "random_seeds": [
+    116,
+    271,
+    593
+  ],
+  "protocols": [
+    "equal_count",
+    "equal_coefficient_energy"
+  ],
+  "display_bands_rgb_one_based": [
+    25,
+    15,
+    6
+  ],
+  "device": "cuda:0",
+  "cpu_svd_threads": 4,
+  "smoke_slices": 2,
+  "strength": "weakest of each matrix includes numerical tail; equal-energy attenuates the same selected directions",
+  "checkpoint_policy": "final E1 checkpoint or last saved full-sized step if E1 hits its declared stop limit",
+  "checkpoint_step": 3100,
+  "formally_evaluated_slices": 124,
+  "smoke": false,
+  "actual_device": "cuda:0",
+  "checkpoint_source_hashes": {
+    "balloons_gt.mat": "e4df6f910e5c21301f03d347da53d2f2d8f4ebb80f52654c57d18b7688e595f6",
+    "balloons_0.05_mask.mat": "c4401988148c6cbe6511f68f63c733ee7a231f6b9e7f098e1a3dc723b239e02b",
+    "balloons_0.05_input.mat": "213e376477bac8642beb99bb09197698be0559cc784e3f241f0b0d458b99c095",
+    "demo_TC.py": "f478b4f9330041e03c2ad7e45f7072d02134fdd17b84a0e979356d7a8b08c1f3",
+    "utils.py": "5a879142d72ba0bb8976f586c5b1371130a17341badb72e616a69e847e453408",
+    "interpolation.m": "530f6990e0c1b23f353ed5a6c991765377d9d30305b303893ce6b3f39fd58754",
+    "interpolate.m": "68826f5e9b5133546a2e9e36411fcf87fc6e2ddde08f4bfbb66dd24c73472fc2"
+  },
+  "restore_audit": {
+    "adam_states": 12,
+    "adam_lr": 0.0005,
+    "step_lr_epoch": 3100,
+    "has_cpu_rng": true,
+    "has_cuda_rng": true
+  },
+  "equivalent_energy": 2.03911843618909e-05,
+  "elapsed_s": 80.1726797,
+  "torch": "1.11.0"
+}

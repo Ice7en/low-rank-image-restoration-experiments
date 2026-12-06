@@ -1,0 +1,33 @@
+{
+  "mathematics_seed": 20261126,
+  "seeds": [
+    116,
+    271,
+    593
+  ],
+  "shape": [
+    32,
+    8,
+    3
+  ],
+  "frequencies": {
+    "low": 2,
+    "high": 11
+  },
+  "low_band_max": 4,
+  "observed_fraction": 0.35,
+  "rank": 3,
+  "expansion": 3,
+  "hidden": 32,
+  "omega": 25,
+  "adam_lr": 0.004,
+  "self_expression_lr": 0.015,
+  "self_expression_weight": 0.001,
+  "coefficient_weight": 0.0001,
+  "steps": 240,
+  "log_every": 5,
+  "convergence_nrmse": 0.25,
+  "basis_sgd_steps": 80,
+  "basis_sgd_lr": 0.12,
+  "threads": 1
+}

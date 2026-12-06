@@ -1,0 +1,32 @@
+{
+  "revision": "5df755e2c6932275962ff626a0538618976f4d6a",
+  "seed": 1,
+  "file": "airplane.tiff",
+  "sampling_ratio": 0.3,
+  "input_sha256": "ae9eba12b80df955e47585bf4a16332ea0dadc753668d3457c509564934dbd40",
+  "ranks": [
+    20,
+    20,
+    20
+  ],
+  "depths": [
+    1,
+    1,
+    2
+  ],
+  "width": 256,
+  "expansion": 10,
+  "omega_0": 90,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.5,
+  "gamma1": 5e-05,
+  "gamma2": 5e-05,
+  "steps": 6001,
+  "log_every": 100,
+  "threads": 2,
+  "torch": "2.10.0+cpu",
+  "numpy": "2.5.5",
+  "device": "cpu",
+  "python": "3.12.14",
+  "benchmark": "Official Airplane inpainting demo; wrappers add logging and exports"
+}

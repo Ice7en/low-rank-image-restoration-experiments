@@ -1,0 +1,34 @@
+function sol  = interpolation(Nhsi,mask)
+A = Nhsi;
+B = padarray(A,[20,20,20],'symmetric','both');
+C = padarray(mask,[20,20,20],'symmetric','both');
+a1 = interpolate(shiftdim(B,1),shiftdim(C,1));
+a1(a1<0) = 0;
+a1(a1>1) = 1;
+a1 = a1(21:end-20,21:end-20,21:end-20);
+a1 = shiftdim(a1,2);
+a1(mask) = Nhsi(mask);
+a2 = interpolate(shiftdim(B,2),shiftdim(C,2));
+a2(a2<0) = 0;
+a2(a2>1) = 1;
+a2 = a2(21:end-20,21:end-20,21:end-20);
+a2 = shiftdim(a2,1);
+a2(mask) = Nhsi(mask);
+a3 = interpolate(B,C);
+a3(a3<0) = 0;
+a3(a3>1) = 1;
+a3 = a3(21:end-20,21:end-20,21:end-20);
+a3(mask) = Nhsi(mask);
+a = 0.25*a1+0.25*a2+0.5*a3;
+a(mask) = Nhsi(mask);
+for jjj = 1:10
+    a = Unfold(a,size(X),3);
+    [u,s,v] = svds(a,5); % set rank
+    a = u*s*v';
+    a = Fold(a,size(X),3);
+    a(a<0) = 0;
+    a(a>1) = 1;
+    a(mask) = Nhsi(mask);
+end
+sol=a;
+end

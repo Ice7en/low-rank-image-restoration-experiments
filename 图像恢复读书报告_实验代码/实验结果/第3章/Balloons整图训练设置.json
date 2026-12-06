@@ -1,0 +1,55 @@
+{
+  "seed": 1,
+  "device": "cuda:0",
+  "threads": 4,
+  "smoke_steps": 8,
+  "steps": 3100,
+  "max_training_seconds": 5400,
+  "log_every": 25,
+  "checkpoint_every": 100,
+  "shape": [
+    512,
+    512,
+    31
+  ],
+  "dataset": "Balloons",
+  "mask_label": "0.05",
+  "weights": {
+    "nuclear": 0.001,
+    "self_expression": 1.0
+  },
+  "initialization": "Archived author interpolation, checked separately from the training",
+  "stop_conditions": [
+    "official budget reached",
+    "90 minutes training",
+    "nonfinite result or inability to advance within available memory"
+  ],
+  "actual_observed_fraction": 0.0503387451171875,
+  "tube_mask": true,
+  "files_sha256": {
+    "balloons_gt.mat": "e4df6f910e5c21301f03d347da53d2f2d8f4ebb80f52654c57d18b7688e595f6",
+    "balloons_0.05_mask.mat": "c4401988148c6cbe6511f68f63c733ee7a231f6b9e7f098e1a3dc723b239e02b",
+    "balloons_0.05_input.mat": "213e376477bac8642beb99bb09197698be0559cc784e3f241f0b0d458b99c095",
+    "demo_TC.py": "f478b4f9330041e03c2ad7e45f7072d02134fdd17b84a0e979356d7a8b08c1f3",
+    "utils.py": "5a879142d72ba0bb8976f586c5b1371130a17341badb72e616a69e847e453408",
+    "interpolation.m": "530f6990e0c1b23f353ed5a6c991765377d9d30305b303893ce6b3f39fd58754",
+    "interpolate.m": "68826f5e9b5133546a2e9e36411fcf87fc6e2ddde08f4bfbb66dd24c73472fc2"
+  },
+  "parameters": 41070536,
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "torch": "1.11.0",
+  "torch_cuda": "11.3",
+  "python": "3.8.20",
+  "tf32": false,
+  "optimizer": "Adam",
+  "lr": 0.002,
+  "scheduler": [
+    1500,
+    0.5
+  ],
+  "heads": 2,
+  "encoders": 1,
+  "expansion": 4,
+  "metric_snapshot": "after update",
+  "smoke": false
+}

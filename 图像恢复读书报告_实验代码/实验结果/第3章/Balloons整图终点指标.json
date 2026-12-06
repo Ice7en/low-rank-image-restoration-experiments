@@ -1,0 +1,19 @@
+{
+  "psnr": 35.698921854388125,
+  "ssim": 0.9564695478512422,
+  "sam_deg": 3.8638588671444154,
+  "observed_rmse": 0.0015841942625063406,
+  "missing_rmse": 0.017026852234550728,
+  "steps": 3100,
+  "stop_reason": "official budget reached",
+  "elapsed_s": 1936.429427,
+  "max_cuda_allocated_mib": 2868.107421875,
+  "max_cuda_reserved_mib": 2978.0,
+  "initial": {
+    "psnr": 29.80589871716702,
+    "ssim": 0.8495770170920116,
+    "sam_deg": 8.214720804647243,
+    "observed_rmse": 0.0,
+    "missing_rmse": 0.03335007921336835
+  }
+}
